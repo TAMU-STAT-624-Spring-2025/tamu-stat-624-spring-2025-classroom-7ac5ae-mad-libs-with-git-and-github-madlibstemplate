@@ -1,21 +1,21 @@
-1. Friend's Name
-2. Adjective
-3. Adjective
-4. Color
-5. Month
-6. Number
-7. Noun (Plural)
-8. Noun (Plural)
-9. Noun
-10. Room Name
-11. Liquid
-12. Adjective
-13. Material
-14. Activity
-15. Adverb
-16. Number
-17. Unit of Time
-18. Different Activity
-19. Adjective
-20. Vehicle
-21. Your Name
+1. Friend's Name: Jimmy
+2. Adjective: microscopic
+3. Adjective: attractive
+4. Color: blue
+5. Month: August
+6. Number: 8
+7. Noun (Plural): toxicologists
+8. Noun (Plural): uber drivers
+9. Noun: beef wellington
+10. Room Name : 1945
+11. Liquid : oil
+12. Adjective : big
+13. Material : steel
+14. Activity : swimming
+15. Adverb : much
+16. Number : 13
+17. Unit of Time : seconds
+18. Different Activity : reading
+19. Adjective : small
+20. Vehicle : Mustang
+21. Your Name : Meghan
